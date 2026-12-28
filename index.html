@@ -3,532 +3,694 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Alphonse Kaboré — Analyste Statisticien &amp; Consultant Data</title>
+<title>Alphonse Kaboré — Analyste statisticien &amp; data scientist</title>
+<meta name="description" content="Alphonse Kaboré, élève ingénieur statisticien-économiste (ISSP, Université Joseph KI-ZERBO). Données d'enquête, économétrie, machine learning, tableaux de bord et formation. Ouagadougou, Burkina Faso.">
+<meta name="author" content="Alphonse Kaboré">
+<meta name="theme-color" content="#0B1F3A">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Alphonse Kaboré — Analyste statisticien &amp; data scientist">
+<meta property="og:description" content="Données d'enquête, économétrie, machine learning, tableaux de bord et formation. Projets, attestations et CV.">
+<meta property="og:url" content="https://kaborealpha.github.io/Portefolio/">
+<meta property="og:image" content="https://kaborealpha.github.io/Portefolio/identity.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1F3A'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-size='26' font-weight='800' fill='%2360A5FA' text-anchor='middle'%3EAK%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 <style>
   :root{
-    --navy:#0F2A43;
-    --navy-2:#183C5E;
-    --gold:#B08D4F;
-    --paper:#FFFFFF;
-    --offwhite:#F4F6F8;
-    --ink:#1C2530;
-    --ink-soft:#5B6472;
-    --line:#E3E6EA;
+    --navy:#0B1F3A;
+    --navy-2:#12305A;
+    --primary:#1D4ED8;
+    --primary-600:#2563EB;
+    --primary-50:#EFF4FF;
+    --sky:#60A5FA;
+    --teal:#0E7490;
+    --teal-50:#ECFEFF;
+    --amber:#B45309;
+    --amber-50:#FFF7ED;
+    --bg:#FFFFFF;
+    --surface:#F7F9FC;
+    --ink:#0F172A;
+    --ink-2:#334155;
+    --ink-soft:#64748B;
+    --line:#E2E8F0;
+    --radius:12px;
+    --shadow:0 1px 2px rgba(15,23,42,.06), 0 4px 16px rgba(15,23,42,.06);
+    --shadow-hover:0 2px 4px rgba(15,23,42,.08), 0 12px 32px rgba(15,23,42,.12);
   }
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{
-    margin:0; background:var(--paper); color:var(--ink);
-    font-family:'Inter',sans-serif; font-size:16px; line-height:1.62; -webkit-font-smoothing:antialiased;
-  }
-  ::selection{ background:var(--gold); color:#fff; }
-  h1,h2,h3{ font-family:'Playfair Display',serif; color:var(--ink); margin:0; font-weight:600; }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; scroll-padding-top:76px; }
+  body{ margin:0; background:var(--bg); color:var(--ink); font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+    font-size:16px; line-height:1.6; -webkit-font-smoothing:antialiased; }
+  ::selection{ background:var(--primary); color:#fff; }
+  h1,h2,h3{ margin:0; color:var(--ink); letter-spacing:-0.015em; }
   a{ color:inherit; }
-  .wrap{ max-width:1080px; margin:0 auto; padding:0 32px; }
-  .eyebrow{
-    font-size:0.76rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase;
-    color:var(--gold); display:flex; align-items:center; gap:10px; margin-bottom:16px;
-  }
-  .eyebrow::before{ content:""; width:28px; height:2px; background:var(--gold); display:inline-block; }
+  img{ max-width:100%; display:block; }
+  .wrap{ max-width:1140px; margin:0 auto; padding:0 32px; }
+  @media (max-width:640px){ .wrap{ padding:0 16px; } }
+  .skip{ position:absolute; left:-999px; top:8px; background:var(--navy); color:#fff; padding:8px 14px; z-index:100; border-radius:6px; }
+  .skip:focus{ left:8px; }
+  :focus-visible{ outline:2px solid var(--primary-600); outline-offset:3px; border-radius:4px; }
 
-  /* NAV */
-  header.site{ position:sticky; top:0; z-index:60; background:rgba(255,255,255,0.94); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
-  .navbar{ max-width:1080px; margin:0 auto; padding:18px 32px; display:flex; align-items:center; justify-content:space-between; }
-  .brand{ font-family:'Playfair Display'; font-weight:700; font-size:1.05rem; color:var(--navy); letter-spacing:0.01em; }
-  .brand span{ color:var(--gold); }
-  nav.links{ display:flex; gap:28px; font-size:0.85rem; font-weight:500; }
-  nav.links a{ text-decoration:none; color:var(--ink-soft); }
-  nav.links a:hover{ color:var(--navy); }
-  .nav-cta{ padding:9px 18px; background:var(--navy); color:#fff; border-radius:2px; text-decoration:none; font-size:0.82rem; font-weight:600; }
-  .nav-cta:hover{ background:var(--gold); }
-  .nav-toggle{ display:none; background:none; border:1px solid var(--line); border-radius:6px; padding:7px 10px; cursor:pointer; }
-  .nav-toggle span{ display:block; width:18px; height:2px; background:var(--navy); margin:3px 0; }
-  @media (max-width:820px){
-    nav.links{ position:fixed; inset:64px 0 auto 0; background:#fff; flex-direction:column; padding:18px 32px; gap:16px;
-      border-bottom:1px solid var(--line); transform:translateY(-120%); transition:transform .3s ease; }
+  /* ---------- NAV ---------- */
+  header.site{ position:sticky; top:0; z-index:60; background:rgba(255,255,255,.92); backdrop-filter:saturate(180%) blur(10px); border-bottom:1px solid var(--line); }
+  .navbar{ max-width:1140px; margin:0 auto; padding:14px 32px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+  @media (max-width:640px){ .navbar{ padding:12px 16px; } }
+  .brand{ display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:700; color:var(--ink); }
+  .brand .logo{ width:34px; height:34px; border-radius:9px; background:var(--navy); color:var(--sky); display:grid; place-items:center; font-weight:800; font-size:.85rem; letter-spacing:.02em; }
+  .brand small{ display:block; font-weight:500; color:var(--ink-soft); font-size:.72rem; line-height:1.1; }
+  nav.links{ display:flex; gap:24px; font-size:.88rem; font-weight:500; }
+  nav.links a{ text-decoration:none; color:var(--ink-2); }
+  nav.links a:hover{ color:var(--primary); }
+  .nav-actions{ display:flex; align-items:center; gap:10px; }
+  .nav-toggle{ display:none; background:none; border:1px solid var(--line); border-radius:8px; padding:8px 11px; cursor:pointer; color:var(--ink); font-size:1rem; }
+  @media (max-width:980px){
+    nav.links{ position:fixed; inset:62px 0 auto 0; background:#fff; flex-direction:column; padding:18px 24px; gap:16px;
+      border-bottom:1px solid var(--line); box-shadow:var(--shadow); transform:translateY(-140%); transition:transform .3s ease; }
     nav.links.open{ transform:translateY(0); }
     .nav-toggle{ display:block; }
-    .nav-cta{ display:none; }
+    .nav-actions .btn{ display:none; }
   }
 
-  /* HERO */
-  .hero{ background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 100%); color:#fff; padding:88px 0 0; position:relative; overflow:hidden; }
-  .hero-grid{ display:grid; grid-template-columns:1.2fr 0.8fr; gap:56px; align-items:center; padding-bottom:64px; }
-  @media (max-width:840px){ .hero-grid{ grid-template-columns:1fr; } }
-  .hero .eyebrow{ color:var(--gold); }
-  .hero h1{ font-size:clamp(2.1rem,4.6vw,3.1rem); line-height:1.16; color:#fff; }
-  .hero .role{ margin-top:14px; font-size:1.08rem; color:#D7DEE8; font-weight:500; }
-  .hero .pitch{ margin-top:20px; max-width:56ch; color:#C4CCD8; font-size:0.98rem; }
-  .cta-row{ margin-top:32px; display:flex; flex-wrap:wrap; gap:14px; }
-  .btn{ display:inline-flex; align-items:center; gap:8px; padding:13px 24px; border-radius:2px; font-size:0.87rem; font-weight:600;
-    text-decoration:none; transition:all .2s ease; }
-  .btn.primary{ background:var(--gold); color:#1C2530; }
-  .btn.primary:hover{ background:#c7a367; }
-  .btn.ghost{ background:transparent; color:#fff; border:1.5px solid rgba(255,255,255,0.4); }
-  .btn.ghost:hover{ border-color:#fff; }
+  /* ---------- BUTTONS ---------- */
+  .btn{ display:inline-flex; align-items:center; gap:9px; padding:11px 20px; border-radius:8px; font-size:.9rem; font-weight:600;
+    text-decoration:none; border:1.5px solid transparent; transition:background .2s, border-color .2s, color .2s, transform .2s; cursor:pointer; }
+  .btn:hover{ transform:translateY(-1px); }
+  .btn.primary{ background:var(--primary); color:#fff; }
+  .btn.primary:hover{ background:var(--primary-600); }
+  .btn.light{ background:#fff; color:var(--navy); }
+  .btn.light:hover{ background:var(--primary-50); }
+  .btn.outline{ border-color:rgba(255,255,255,.35); color:#fff; }
+  .btn.outline:hover{ border-color:#fff; background:rgba(255,255,255,.06); }
+  .btn.sm{ padding:8px 14px; font-size:.84rem; }
+  .icon-btn{ width:42px; height:42px; border-radius:8px; display:inline-grid; place-items:center; border:1.5px solid rgba(255,255,255,.3); color:#fff; text-decoration:none; font-size:1.05rem; transition:background .2s, border-color .2s; }
+  .icon-btn:hover{ border-color:#fff; background:rgba(255,255,255,.08); }
 
-  .headshot{ justify-self:center; }
-  .hs-frame{
-    width:250px; height:300px; border:1px solid rgba(176,141,79,0.5); padding:10px;
-  }
-  .hs-frame .art{ width:100%; height:100%; background:linear-gradient(180deg,#22456B,#0F2A43); overflow:hidden; }
+  /* ---------- HERO ---------- */
+  .hero{ background:radial-gradient(1200px 500px at 85% -10%, rgba(37,99,235,.35), transparent 60%), linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 100%); color:#fff; padding:80px 0 0; }
+  .hero-grid{ display:grid; grid-template-columns:1.3fr .7fr; gap:56px; align-items:center; padding-bottom:60px; }
+  @media (max-width:900px){ .hero-grid{ grid-template-columns:1fr; gap:36px; } .photo{ order:-1; } }
+  .pill{ display:inline-flex; align-items:center; gap:8px; padding:6px 12px; border-radius:999px; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16);
+    font-size:.78rem; font-weight:600; color:#DBEAFE; }
+  .pill .dot{ width:8px; height:8px; border-radius:50%; background:#34D399; box-shadow:0 0 0 3px rgba(52,211,153,.25); }
+  .hero h1{ margin-top:18px; font-size:clamp(2.4rem,5.4vw,3.6rem); line-height:1.05; color:#fff; font-weight:800; letter-spacing:-0.03em; }
+  .hero .role{ margin-top:12px; font-size:1.12rem; color:var(--sky); font-weight:600; }
+  .hero .pitch{ margin-top:18px; max-width:60ch; color:#CBD5E1; font-size:1.02rem; }
+  .cta-row{ margin-top:28px; display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+  .photo{ justify-self:center; position:relative; }
+  .photo img{ width:280px; height:330px; object-fit:cover; border-radius:18px; border:4px solid rgba(255,255,255,.1); box-shadow:0 20px 50px rgba(0,0,0,.35); background:#1E3A5F; }
+  @media (max-width:900px){ .photo{ justify-self:start; } .photo img{ width:150px; height:176px; border-radius:14px; } }
+  .photo .badge{ position:absolute; left:-18px; bottom:22px; background:#fff; color:var(--ink); border-radius:12px; padding:10px 14px; box-shadow:var(--shadow-hover);
+    display:flex; gap:10px; align-items:center; font-size:.8rem; font-weight:600; max-width:230px; }
+  .photo .badge i{ color:var(--amber); font-size:1.3rem; }
+  .photo .badge small{ display:block; color:var(--ink-soft); font-weight:500; }
+  @media (max-width:900px){ .photo .badge{ display:none; } }
 
-  .stat-bar{ background:rgba(255,255,255,0.06); border-top:1px solid rgba(255,255,255,0.12); }
+  .stat-bar{ border-top:1px solid rgba(255,255,255,.12); background:rgba(255,255,255,.03); }
   .stat-grid{ display:grid; grid-template-columns:repeat(4,1fr); }
-  @media (max-width:700px){ .stat-grid{ grid-template-columns:repeat(2,1fr); } }
-  .stat{ padding:26px 10px; text-align:center; border-right:1px solid rgba(255,255,255,0.12); }
+  @media (max-width:760px){ .stat-grid{ grid-template-columns:repeat(2,1fr); } .stat:nth-child(2){ border-right:none; } .stat:nth-child(-n+2){ border-bottom:1px solid rgba(255,255,255,.12); } }
+  .stat{ padding:22px 14px; display:flex; gap:14px; align-items:center; border-right:1px solid rgba(255,255,255,.12); }
   .stat:last-child{ border-right:none; }
-  .stat .n{ font-family:'Playfair Display'; font-size:1.7rem; color:var(--gold); font-weight:700; }
-  .stat .l{ font-size:0.76rem; color:#B9C2D0; margin-top:4px; text-transform:uppercase; letter-spacing:0.06em; }
+  .stat i{ font-size:1.25rem; color:var(--sky); width:24px; text-align:center; flex:none; }
+  .stat .n{ font-size:1.25rem; font-weight:800; color:#fff; line-height:1.2; }
+  .stat .l{ font-size:.76rem; color:#94A3B8; }
 
-  /* SECTIONS */
-  section{ padding:80px 0; border-bottom:1px solid var(--line); }
-  section:last-of-type{ border-bottom:none; }
-  section.tint{ background:var(--offwhite); }
-  .sec-title{ max-width:640px; margin-bottom:48px; }
-  .sec-title h2{ font-size:1.9rem; margin-top:6px; }
-  .sec-title p{ margin-top:14px; color:var(--ink-soft); font-size:0.98rem; }
-  .reveal{ opacity:0; transform:translateY(14px); transition:opacity .55s ease, transform .55s ease; }
-  .reveal.in{ opacity:1; transform:none; }
+  /* ---------- SECTIONS ---------- */
+  section{ padding:88px 0; }
+  section.alt{ background:var(--surface); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  @media (max-width:640px){ section{ padding:60px 0; } }
+  .sec-head{ max-width:700px; margin-bottom:44px; }
+  .kicker{ display:inline-flex; align-items:center; gap:8px; font-size:.78rem; font-weight:700; text-transform:uppercase; letter-spacing:.12em; color:var(--primary); margin-bottom:10px; }
+  .sec-head h2{ font-size:clamp(1.7rem,3.2vw,2.2rem); font-weight:800; }
+  .sec-head p{ margin:12px 0 0; color:var(--ink-soft); font-size:1rem; }
+  .sub-h{ font-size:.8rem; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:var(--ink-soft); margin:52px 0 18px; display:flex; align-items:center; gap:10px; }
+  .sub-h::after{ content:""; flex:1; height:1px; background:var(--line); }
+  .js .reveal{ opacity:0; transform:translateY(14px); transition:opacity .5s ease, transform .5s ease; }
+  .js .reveal.in{ opacity:1; transform:none; }
+  @media (prefers-reduced-motion:reduce){ .js .reveal{ opacity:1; transform:none; transition:none; } html{ scroll-behavior:auto; } .btn:hover{ transform:none; } }
 
-  /* EXPERTISE GRID */
-  .expertise-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line); }
-  @media (max-width:820px){ .expertise-grid{ grid-template-columns:repeat(2,1fr); } }
-  @media (max-width:560px){ .expertise-grid{ grid-template-columns:1fr; } }
-  .exp-card{ background:#fff; padding:30px 26px; }
-  .exp-card .ic{ width:34px; height:34px; margin-bottom:16px; }
-  .exp-card h3{ font-size:1.02rem; font-weight:600; font-family:'Inter'; }
-  .exp-card p{ font-size:0.87rem; color:var(--ink-soft); margin:9px 0 0; }
+  .ic{ width:44px; height:44px; border-radius:10px; display:grid; place-items:center; font-size:1.1rem; flex:none; background:var(--primary-50); color:var(--primary); }
+  .ic.teal{ background:var(--teal-50); color:var(--teal); }
+  .ic.amber{ background:var(--amber-50); color:var(--amber); }
+  .ic.navy{ background:#E8EDF5; color:var(--navy); }
 
-  /* EXPERIENCE LIST */
-  .xp-row{ display:grid; grid-template-columns:190px 1fr; gap:34px; padding:28px 0; border-top:1px solid var(--line); }
-  .xp-row:first-of-type{ border-top:none; }
-  @media (max-width:700px){ .xp-row{ grid-template-columns:1fr; gap:8px; } }
-  .xp-date{ font-size:0.82rem; font-weight:600; color:var(--gold); text-transform:uppercase; letter-spacing:0.04em; padding-top:2px; }
-  .xp-body h3{ font-size:1.08rem; font-weight:600; font-family:'Inter'; }
-  .xp-org{ font-size:0.87rem; color:var(--navy-2); font-weight:600; margin-top:4px; }
-  .xp-body ul{ margin:12px 0 0; padding-left:19px; font-size:0.92rem; color:var(--ink); }
-  .xp-body ul li{ margin-bottom:6px; }
-  .xp-body ul li::marker{ color:var(--gold); }
+  .card{ background:#fff; border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); transition:box-shadow .2s, transform .2s, border-color .2s; }
+  .card:hover{ box-shadow:var(--shadow-hover); transform:translateY(-2px); border-color:#CBD5E1; }
+  @media (prefers-reduced-motion:reduce){ .card:hover{ transform:none; } }
 
-  /* PROJECTS */
-  .case-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); }
-  @media (max-width:760px){ .case-grid{ grid-template-columns:1fr; } }
-  .case{ background:#fff; padding:28px 26px; display:flex; flex-direction:column; gap:10px; }
-  .case .tag{ font-size:0.7rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:var(--gold); }
-  .case h3{ font-size:1.02rem; font-weight:600; font-family:'Inter'; line-height:1.35; }
-  .case p{ font-size:0.87rem; color:var(--ink-soft); margin:0; flex:1; }
-  .case a{ font-size:0.8rem; font-weight:600; color:var(--navy-2); text-decoration:none; margin-top:4px; }
-  .case a:hover{ color:var(--gold); }
+  /* ---------- EXPERTISE ---------- */
+  .grid-3{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  @media (max-width:900px){ .grid-3{ grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:600px){ .grid-3{ grid-template-columns:1fr; } }
+  .exp-card{ padding:26px 24px; }
+  .exp-card h3{ margin-top:16px; font-size:1.02rem; font-weight:700; }
+  .exp-card p{ margin:8px 0 0; font-size:.9rem; color:var(--ink-soft); }
 
-  /* SKILLS */
-  .skill-cols{ display:grid; grid-template-columns:1.1fr 0.9fr; gap:56px; }
-  @media (max-width:800px){ .skill-cols{ grid-template-columns:1fr; } }
-  .skill-list{ list-style:none; margin:0; padding:0; }
-  .skill-list li{ padding:13px 0; border-bottom:1px solid var(--line); font-size:0.92rem; display:flex; gap:12px; }
-  .skill-list li:last-child{ border-bottom:none; }
-  .skill-list li::before{ content:"—"; color:var(--gold); font-weight:700; flex:none; }
-  .tool-table{ width:100%; border-collapse:collapse; font-size:0.88rem; }
-  .tool-table td{ padding:12px 0; border-bottom:1px solid var(--line); vertical-align:top; }
-  .tool-table td.domain{ width:40%; color:var(--navy-2); font-weight:600; padding-right:14px; font-size:0.84rem; }
+  /* ---------- PROJECTS ---------- */
+  .feat-card{ padding:26px 24px; display:flex; flex-direction:column; gap:12px; }
+  .feat-top{ display:flex; gap:14px; align-items:flex-start; }
+  .tag{ font-size:.7rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--teal); }
+  .feat-card h3{ font-size:1.06rem; font-weight:700; line-height:1.35; margin-top:2px; }
+  .feat-card ul{ margin:0; padding-left:18px; font-size:.9rem; color:var(--ink-2); }
+  .feat-card ul li{ margin-bottom:6px; }
+  .feat-card ul li::marker{ color:var(--primary); }
+  .chips{ display:flex; flex-wrap:wrap; gap:6px; margin-top:auto; padding-top:4px; }
+  .chip{ font-size:.74rem; font-weight:600; color:var(--ink-2); background:var(--surface); border:1px solid var(--line); padding:3px 10px; border-radius:999px; }
+  .link{ display:inline-flex; align-items:center; gap:7px; font-size:.85rem; font-weight:600; color:var(--primary); text-decoration:none; }
+  .link:hover{ text-decoration:underline; }
+  .mini{ padding:20px 20px; display:flex; gap:14px; align-items:flex-start; }
+  .mini .ic{ width:40px; height:40px; font-size:1rem; }
+  .mini h3{ font-size:.95rem; font-weight:700; line-height:1.35; }
+  .mini p{ margin:5px 0 0; font-size:.86rem; color:var(--ink-soft); }
+  .mini .link{ margin-top:8px; }
 
-  /* FORMATION */
-  .two-col{ display:grid; grid-template-columns:1fr 1fr; gap:56px; }
-  @media (max-width:760px){ .two-col{ grid-template-columns:1fr; } }
-  .edu-item{ padding:20px 0; border-top:1px solid var(--line); }
-  .edu-item:first-child{ border-top:none; }
-  .edu-item h3{ font-size:0.98rem; font-weight:600; font-family:'Inter'; }
-  .edu-item .when{ font-size:0.78rem; font-weight:600; color:var(--gold); text-transform:uppercase; letter-spacing:0.04em; margin-top:5px; }
-  .edu-item p{ font-size:0.87rem; margin:9px 0 0; color:var(--ink-soft); }
-  .cert-list{ list-style:none; margin:0; padding:0; }
-  .cert-list li{ display:flex; justify-content:space-between; gap:14px; padding:14px 0; border-top:1px solid var(--line); font-size:0.89rem; }
-  .cert-list li:first-child{ border-top:none; }
-  .cert-list .when{ font-size:0.76rem; color:var(--ink-soft); white-space:nowrap; padding-top:2px; }
+  /* ---------- EXPERIENCE TIMELINE ---------- */
+  .timeline{ position:relative; margin-left:22px; }
+  .timeline::before{ content:""; position:absolute; left:0; top:6px; bottom:6px; width:2px; background:var(--line); }
+  .tl-item{ position:relative; padding:0 0 30px 42px; }
+  .tl-item:last-child{ padding-bottom:0; }
+  .tl-dot{ position:absolute; left:-21px; top:0; width:42px; height:42px; border-radius:50%; background:#fff; border:2px solid var(--line); display:grid; place-items:center; color:var(--primary); font-size:.95rem; }
+  .tl-head{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 16px; align-items:baseline; }
+  .tl-item h3{ font-size:1.04rem; font-weight:700; }
+  .tl-date{ font-size:.8rem; font-weight:600; color:var(--ink-soft); white-space:nowrap; }
+  .tl-org{ font-size:.9rem; color:var(--primary); font-weight:600; margin-top:2px; }
+  .tl-item ul{ margin:8px 0 0; padding-left:18px; font-size:.92rem; color:var(--ink-2); }
+  .tl-item ul li{ margin-bottom:4px; }
+  .proof{ display:inline-flex; align-items:center; gap:6px; margin-top:8px; margin-right:10px; font-size:.78rem; font-weight:600; color:var(--teal);
+    background:var(--teal-50); border:1px solid #CFFAFE; padding:4px 10px; border-radius:999px; text-decoration:none; }
+  .proof:hover{ border-color:var(--teal); }
 
-  /* LANGUES */
-  .lang-row{ display:flex; gap:48px; flex-wrap:wrap; }
-  .lang-item .name{ font-family:'Playfair Display'; font-weight:600; font-size:1.05rem; }
-  .lang-item .level{ font-size:0.85rem; color:var(--ink-soft); margin-top:6px; max-width:26ch; }
+  /* ---------- RESEARCH ---------- */
+  .grid-2{ display:grid; grid-template-columns:repeat(2,1fr); gap:20px; }
+  @media (max-width:760px){ .grid-2{ grid-template-columns:1fr; } }
+  .pub{ padding:22px 22px; display:flex; gap:14px; align-items:flex-start; }
+  .pub h3{ font-size:.98rem; font-weight:700; line-height:1.4; }
+  .pub .who{ margin-top:6px; font-size:.86rem; color:var(--primary); font-weight:600; }
+  .pub .meta{ margin-top:4px; font-size:.85rem; color:var(--ink-soft); }
+  .status{ display:inline-block; margin-top:10px; font-size:.7rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; padding:3px 9px; border-radius:999px; background:var(--primary-50); color:var(--primary); }
+  .status.review{ background:var(--amber-50); color:var(--amber); }
 
-  /* FOOTER */
-  footer{ background:var(--navy); color:#fff; padding:76px 0 40px; }
-  .foot-grid{ display:grid; grid-template-columns:1.2fr 0.8fr; gap:44px; }
-  @media (max-width:700px){ .foot-grid{ grid-template-columns:1fr; } }
-  footer h2{ color:#fff; font-size:2.05rem; max-width:15ch; }
-  footer .sub{ color:#C4CCD8; margin-top:16px; max-width:46ch; font-size:0.96rem; }
-  footer .cta-row .btn.primary{ color:#12233A; }
-  .foot-links{ display:flex; flex-direction:column; gap:15px; font-size:0.93rem; }
-  .foot-links .lbl{ font-size:0.72rem; text-transform:uppercase; letter-spacing:0.1em; color:#8493A8; margin-bottom:2px; }
-  .foot-links a{ text-decoration:none; color:#fff; border-bottom:1px solid rgba(255,255,255,0.25); padding-bottom:4px; width:fit-content; }
-  .foot-links a:hover{ border-color:var(--gold); color:var(--gold); }
-  .foot-bottom{ margin-top:56px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.14); font-size:0.76rem; color:#7C899C;
-    display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+  /* ---------- ATTESTATIONS ---------- */
+  .att-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+  @media (max-width:1000px){ .att-grid{ grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:560px){ .att-grid{ grid-template-columns:1fr; } }
+  .att{ overflow:hidden; display:flex; flex-direction:column; }
+  .att .thumb{ aspect-ratio:4/3; background:var(--surface); border-bottom:1px solid var(--line); overflow:hidden; display:block; }
+  .att .thumb img{ width:100%; height:100%; object-fit:cover; object-position:top; transition:transform .3s; }
+  .att:hover .thumb img{ transform:scale(1.03); }
+  .att-body{ padding:16px 18px 18px; display:flex; flex-direction:column; gap:6px; flex:1; }
+  .att-type{ display:flex; align-items:center; gap:7px; font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.07em; color:var(--amber); }
+  .att h3{ font-size:.95rem; font-weight:700; line-height:1.35; }
+  .att p{ margin:0; font-size:.84rem; color:var(--ink-soft); }
+  .att-actions{ display:flex; flex-wrap:wrap; gap:8px 14px; margin-top:auto; padding-top:8px; }
+
+  .cert-list{ display:grid; grid-template-columns:repeat(2,1fr); gap:12px 20px; }
+  @media (max-width:700px){ .cert-list{ grid-template-columns:1fr; } }
+  .cert{ display:flex; gap:12px; align-items:center; padding:14px 16px; }
+  .cert .ic{ width:38px; height:38px; font-size:.95rem; }
+  .cert b{ display:block; font-size:.9rem; }
+  .cert span{ font-size:.82rem; color:var(--ink-soft); }
+
+  .online{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+  @media (max-width:900px){ .online{ grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:560px){ .online{ grid-template-columns:1fr; } }
+  .online a{ display:flex; gap:12px; align-items:center; padding:14px 16px; text-decoration:none; }
+  .online a .ic{ width:38px; height:38px; font-size:1rem; }
+  .online b{ display:block; font-size:.9rem; color:var(--ink); }
+  .online span{ font-size:.8rem; color:var(--ink-soft); }
+  .online .ext{ margin-left:auto; color:var(--ink-soft); font-size:.8rem; }
+
+  /* ---------- SKILLS ---------- */
+  .skill-card{ padding:24px; }
+  .skill-card h3{ display:flex; align-items:center; gap:12px; font-size:1rem; font-weight:700; margin-bottom:14px; }
+  .skill-card h3 .ic{ width:38px; height:38px; font-size:.95rem; }
+  .skill-card .chips{ margin-top:0; padding-top:0; }
+
+  /* ---------- EDUCATION ---------- */
+  .edu{ padding:20px 22px; display:flex; gap:14px; align-items:flex-start; }
+  .edu h3{ font-size:.98rem; font-weight:700; line-height:1.35; }
+  .edu .when{ margin-top:4px; font-size:.82rem; color:var(--ink-soft); font-weight:500; }
+  .edu p{ margin:6px 0 0; font-size:.86rem; color:var(--ink-2); font-style:italic; }
+  .lang{ display:flex; flex-wrap:wrap; gap:12px; margin-top:20px; }
+  .lang div{ padding:10px 16px; border:1px solid var(--line); border-radius:10px; background:#fff; font-size:.88rem; }
+  .lang b{ margin-right:6px; }
+
+  /* ---------- FOOTER ---------- */
+  footer{ background:var(--navy); color:#fff; padding:80px 0 34px; }
+  .foot-grid{ display:grid; grid-template-columns:1.2fr .8fr; gap:48px; }
+  @media (max-width:800px){ .foot-grid{ grid-template-columns:1fr; } }
+  footer h2{ color:#fff; font-size:clamp(1.8rem,3.6vw,2.4rem); font-weight:800; max-width:18ch; }
+  footer .sub{ color:#CBD5E1; margin-top:14px; max-width:50ch; }
+  .contact-list{ display:flex; flex-direction:column; gap:12px; }
+  .contact-list a{ display:flex; align-items:center; gap:14px; text-decoration:none; color:#fff; padding:12px 14px; border:1px solid rgba(255,255,255,.12); border-radius:10px; transition:border-color .2s, background .2s; overflow-wrap:anywhere; }
+  .contact-list a:hover{ border-color:var(--sky); background:rgba(255,255,255,.04); }
+  .contact-list i{ width:20px; text-align:center; color:var(--sky); font-size:1.05rem; flex:none; }
+  .contact-list small{ display:block; color:#94A3B8; font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; }
+  .foot-bottom{ margin-top:56px; padding-top:20px; border-top:1px solid rgba(255,255,255,.12); font-size:.8rem; color:#94A3B8; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+
+  @media print{
+    header.site, .cta-row, .nav-actions, .att-actions, .photo .badge{ display:none !important; }
+    .hero, footer{ background:#fff !important; color:var(--ink) !important; }
+    .hero h1, footer h2, .stat .n{ color:var(--navy) !important; }
+    .hero .pitch, footer .sub, .contact-list a{ color:var(--ink) !important; }
+    section{ padding:24px 0; }
+    .card{ box-shadow:none; }
+    .js .reveal{ opacity:1 !important; transform:none !important; }
+  }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Aller au contenu</a>
 
 <header class="site">
   <div class="navbar">
-    <div class="brand">KABORÉ <span>Alphonse</span></div>
-    <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
-    <nav class="links" id="navLinks">
+    <a class="brand" href="#top" aria-label="Accueil">
+      <span class="logo">AK</span>
+      <span>Alphonse Kaboré<small>Analyste statisticien</small></span>
+    </a>
+    <nav class="links" id="navLinks" aria-label="Navigation principale">
       <a href="#expertise">Expertise</a>
-      <a href="#experiences">Expérience</a>
-      <a href="#projets">Études de cas</a>
-      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#experience">Expérience</a>
+      <a href="#recherche">Recherche</a>
+      <a href="#attestations">Attestations</a>
       <a href="#formation">Formation</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="nav-cta" href="mailto:kaborealphonse75@gmail.com">Me contacter</a>
+    <div class="nav-actions">
+      <a class="btn primary sm" href="cv/CV_Alphonse_KABORE.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-download" aria-hidden="true"></i> CV</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+    </div>
   </div>
 </header>
 
-<section class="hero">
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <div class="eyebrow">Analyste Statisticien · Ouagadougou, Burkina Faso</div>
-        <h1>Une expertise statistique et économétrique au service de la décision.</h1>
-        <p class="role">Ingénieur Statisticien Économiste en formation — ISSP, Université Joseph KI-ZERBO</p>
-        <p class="pitch">Je suis ingénieur statisticien économiste en formation et titulaire d’une licence professionnelle en Analyse Statistique option Informatique décisionnelle à l'ISSP (Université Joseph Ki-Zerbo), je possède une solide maîtrise de la collecte de données qualitatives et quantitatives, en traitement et analyse des données et en visualisation. Par ailleurs, j’accorde une importance particulière au partage des connaissances, au travail collaboratif et au sens des responsabilités.</p>
+        <span class="pill"><span class="dot"></span>Disponible pour stages, missions et formations</span>
+        <h1>Alphonse Kaboré</h1>
+        <p class="role">Analyste statisticien · Data scientist junior · Formateur</p>
+        <p class="pitch">Élève ingénieur statisticien-économiste à l'ISSP (Université Joseph KI-ZERBO). Je travaille sur des données d'enquête et des données administratives : collecte numérique, apurement, analyse économétrique, machine learning et tableaux de bord. J'enseigne R, Python et Excel, en présentiel et en ligne.</p>
         <div class="cta-row">
-          <a class="btn primary" href="mailto:kaborealphonse75@gmail.com">Discuter d'un projet</a>
-          <a class="btn ghost" href="https://github.com/kaborealpha" target="_blank" rel="noopener">Voir mes travaux</a>
+          <a class="btn light" href="cv/CV_Alphonse_KABORE.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Télécharger le CV</a>
+          <a class="btn outline" href="#attestations"><i class="fa-solid fa-certificate" aria-hidden="true"></i> Attestations</a>
+          <a class="icon-btn" href="https://www.linkedin.com/in/alphonse-kabore-9b6667299/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+          <a class="icon-btn" href="https://github.com/kaborealpha" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+          <a class="icon-btn" href="mailto:kaborealphonse75@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
         </div>
       </div>
-      <div class="headshot">
-        <div class="hs-frame">
-          <div class="art">
-            <img src="https://kaborealpha.github.io/identity.jpg" alt="Alphonse Kaboré" style="width:100%;height:100%;object-fit:cover;display:block;">
-          </div>
-        </div>
+      <div class="photo">
+        <img src="identity.jpg" alt="Portrait d'Alphonse Kaboré" width="280" height="330">
+        <div class="badge"><i class="fa-solid fa-trophy" aria-hidden="true"></i><div>2ᵉ place internationale<small>CANSD 2026 · Data Afrique Hub</small></div></div>
       </div>
     </div>
   </div>
   <div class="stat-bar">
     <div class="wrap">
       <div class="stat-grid">
-        <div class="stat"><div class="n">3+</div><div class="l">Ans de terrain</div></div>
-        <div class="stat"><div class="n">6</div><div class="l">Missions &amp; expériences</div></div>
-        <div class="stat"><div class="n">9</div><div class="l">Projets réalisés</div></div>
-        <div class="stat"><div class="n">3</div><div class="l">Langues parlées</div></div>
+        <div class="stat"><i class="fa-solid fa-trophy" aria-hidden="true"></i><div><div class="n">2ᵉ</div><div class="l">Finale continentale CANSD 2026</div></div></div>
+        <div class="stat"><i class="fa-solid fa-users" aria-hidden="true"></i><div><div class="n">238</div><div class="l">Participants formés en ligne (15 pays)</div></div></div>
+        <div class="stat"><i class="fa-solid fa-house-chimney" aria-hidden="true"></i><div><div class="n">7 176</div><div class="l">Ménages analysés (EHCVM 2021)</div></div></div>
+        <div class="stat"><i class="fa-solid fa-book-open" aria-hidden="true"></i><div><div class="n">4</div><div class="l">Articles de recherche en cours</div></div></div>
       </div>
     </div>
   </div>
 </section>
 
+<!-- ================= EXPERTISE ================= -->
 <section id="expertise">
   <div class="wrap">
-    <div class="sec-title reveal">
-      <div class="eyebrow" style="color:var(--gold);">Domaines d'expertise</div>
-      <h2>Ce que je peux apporter à votre organisation</h2>
-      <p>Une pratique construite sur le terrain — enquêtes, formation, développement — et rigoureusement fondée en économétrie et en science des données.</p>
+    <div class="sec-head reveal">
+      <div class="kicker"><i class="fa-solid fa-compass" aria-hidden="true"></i> Expertise</div>
+      <h2>Ce que je fais</h2>
+      <p>Une pratique construite sur des projets concrets (enquêtes nationales, recensement, projets de recherche) et fondée sur l'économétrie et la science des données.</p>
     </div>
-    <div class="expertise-grid reveal">
-      <div class="exp-card">
-        <svg class="ic" viewBox="0 0 34 34"><rect x="4" y="18" width="5" height="12" fill="#B08D4F"/><rect x="14.5" y="10" width="5" height="20" fill="#0F2A43"/><rect x="25" y="4" width="5" height="26" fill="#B08D4F"/></svg>
-        <h3>Économétrie appliquée</h3>
-        <p>Modèles linéaires et non linéaires, séries temporelles (ARIMA, SARIMA, ARDL, GARCH), modèles de durée et estimations robustes.</p>
-      </div>
-      <div class="exp-card">
-        <svg class="ic" viewBox="0 0 34 34"><circle cx="10" cy="10" r="4" fill="#0F2A43"/><circle cx="24" cy="10" r="4" fill="#B08D4F"/><circle cx="17" cy="24" r="4" fill="#0F2A43"/><path d="M10,14 L17,20 M24,14 L17,20" stroke="#B08D4F" stroke-width="1.4"/></svg>
-        <h3>Machine Learning</h3>
-        <p>Modèles supervisés et non supervisés — forêts aléatoires, XGBoost, réseaux de neurones, DBSCAN — appliqués à des cas concrets.</p>
-      </div>
-      <div class="exp-card">
-        <svg class="ic" viewBox="0 0 34 34"><rect x="5" y="6" width="24" height="22" rx="1" fill="none" stroke="#0F2A43" stroke-width="1.6"/><path d="M9,13 h16 M9,18 h16 M9,23 h10" stroke="#B08D4F" stroke-width="1.6"/></svg>
-        <h3>Enquêtes &amp; collecte de données</h3>
-        <p>Conception de questionnaires, collecte numérique via ODK et CSPro, enquêtes téléphoniques et en face-à-face, apurement statistique.</p>
-      </div>
-      <div class="exp-card">
-        <svg class="ic" viewBox="0 0 34 34"><path d="M6,28 L6,10 L28,10 L28,28 Z" fill="none" stroke="#0F2A43" stroke-width="1.6"/><path d="M6,10 L17,4 L28,10" fill="none" stroke="#B08D4F" stroke-width="1.6"/></svg>
-        <h3>Formation &amp; renforcement de capacités</h3>
-        <p>Conception et animation de modules — R, Python, machine learning, analyse statistique — pour publics spécialistes et non-spécialistes.</p>
-      </div>
-      <div class="exp-card">
-        <svg class="ic" viewBox="0 0 34 34"><rect x="5" y="20" width="5" height="9" fill="#0F2A43"/><rect x="14.5" y="14" width="5" height="15" fill="#B08D4F"/><rect x="24" y="6" width="5" height="23" fill="#0F2A43"/></svg>
-        <h3>Visualisation &amp; Business Intelligence</h3>
-        <p>Tableaux de bord dynamiques avec R Shiny, Power BI, Streamlit et Tableau, pensés pour l'aide à la décision.</p>
-      </div>
-      <div class="exp-card">
-        <svg class="ic" viewBox="0 0 34 34"><rect x="4" y="6" width="26" height="22" rx="1" fill="none" stroke="#0F2A43" stroke-width="1.6"/><path d="M9,13 L14,18 L9,23 M17,23 h9" stroke="#B08D4F" stroke-width="1.6" fill="none"/></svg>
-        <h3>Développement d'outils web</h3>
-        <p>Applications Django, sites institutionnels et outils métiers connectés à des bases MySQL, PostgreSQL ou MongoDB.</p>
-      </div>
+    <div class="grid-3 reveal">
+      <div class="card exp-card"><div class="ic"><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i></div><h3>Enquêtes &amp; qualité des données</h3><p>Questionnaires, collecte numérique (ODK, CSPro), apurement, contrôles de cohérence et détection d'anomalies.</p></div>
+      <div class="card exp-card"><div class="ic teal"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div><h3>Économétrie appliquée</h3><p>Analyse pondérée d'enquête, modèles logit et multinomiaux, modèles de durée, séries temporelles (ARIMA, ARDL, GARCH).</p></div>
+      <div class="card exp-card"><div class="ic navy"><i class="fa-solid fa-brain" aria-hidden="true"></i></div><h3>Machine learning &amp; NLP</h3><p>Random Forest, XGBoost, LightGBM, clustering, réseaux de neurones et modélisation thématique (BERTopic).</p></div>
+      <div class="card exp-card"><div class="ic"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i></div><h3>Tableaux de bord &amp; reporting</h3><p>Indicateurs et tableaux de bord avec R Shiny, Power BI, Streamlit et Excel avancé.</p></div>
+      <div class="card exp-card"><div class="ic amber"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></div><h3>Formation</h3><p>R, Python, Excel avancé et machine learning, en présentiel et en ligne, pour étudiants et professionnels.</p></div>
+      <div class="card exp-card"><div class="ic teal"><i class="fa-solid fa-code" aria-hidden="true"></i></div><h3>Outils web &amp; bases de données</h3><p>Applications Django, outils de gestion et bases MySQL, PostgreSQL ou Access, déployés en ligne.</p></div>
     </div>
   </div>
 </section>
 
-<section id="experiences" class="tint">
+<!-- ================= PROJECTS ================= -->
+<section id="projets" class="alt">
   <div class="wrap">
-    <div class="sec-title reveal">
-      <div class="eyebrow">Parcours</div>
+    <div class="sec-head reveal">
+      <div class="kicker"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Projets</div>
+      <h2>Projets sélectionnés</h2>
+      <p>Trois projets représentatifs, suivis de l'ensemble de mes autres réalisations.</p>
+    </div>
+
+    <div class="grid-3 reveal">
+      <article class="card feat-card">
+        <div class="feat-top"><div class="ic"><i class="fa-solid fa-people-roof" aria-hidden="true"></i></div>
+          <div><span class="tag">Socio-économie · Stata</span><h3>Chocs et stratégies de survie des ménages — EHCVM 2021</h3></div></div>
+        <ul>
+          <li>Fusion de 7 modules d'enquête en une base de 7 176 ménages ; contrôle des doublons, des valeurs manquantes et des codes</li>
+          <li>22 chocs classés en covariants ou idiosyncratiques ; 24 stratégies en protectrices ou destructrices d'actifs</li>
+          <li>Logit multinomial pondéré : chocs covariants, milieu rural et taille du ménage augmentent le recours aux stratégies destructrices</li>
+        </ul>
+        <div class="chips"><span class="chip">Stata</span><span class="chip">Enquête pondérée</span><span class="chip">Logit multinomial</span></div>
+      </article>
+
+      <article class="card feat-card">
+        <div class="feat-top"><div class="ic teal"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i></div>
+          <div><span class="tag">Qualité des données · Python</span><h3>Détection d'anomalies dans les données d'enquête — EHCVM 2021</h3></div></div>
+        <ul>
+          <li>Contrôles de cohérence, filtres de Tukey, z-scores robustes et distance de Mahalanobis robuste</li>
+          <li>Comparaison d'Isolation Forest, LOF et DBSCAN (distance de Gower)</li>
+          <li>Liste priorisée de 123 ménages à vérifier : une valeur atypique est un cas à examiner, pas forcément une erreur</li>
+        </ul>
+        <div class="chips"><span class="chip">pandas</span><span class="chip">scikit-learn</span><span class="chip">Isolation Forest</span></div>
+      </article>
+
+      <article class="card feat-card">
+        <div class="feat-top"><div class="ic navy"><i class="fa-solid fa-school" aria-hidden="true"></i></div>
+          <div><span class="tag">Éducation · R Shiny</span><h3>Système de données et tableau de bord — projet KIX-SEEDS</h3></div></div>
+        <ul>
+          <li>Questionnaires enseignants, élèves et écoles ; outils de collecte numérique et architecture du système de données</li>
+          <li>Tableau de bord R Shiny des indicateurs de performance de l'éducation primaire</li>
+        </ul>
+        <div class="chips"><span class="chip">R Shiny</span><span class="chip">Collecte numérique</span></div>
+        <a class="link" href="https://dashbor.shinyapps.io/shinyapp/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Ouvrir le tableau de bord</a>
+      </article>
+    </div>
+
+    <h3 class="sub-h reveal">Autres réalisations</h3>
+    <div class="grid-3 reveal">
+      <div class="card mini"><div class="ic amber"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></div><div><h3>Prédiction du risque de fraude Mobile Money</h3><p>XGBoost, LightGBM et clustering.</p></div></div>
+      <div class="card mini"><div class="ic teal"><i class="fa-solid fa-leaf" aria-hidden="true"></i></div><div><h3>Détection des maladies des feuilles de tomate</h3><p>Classification d'images : CNN, ResNet, MobileNet.</p></div></div>
+      <div class="card mini"><div class="ic"><i class="fa-solid fa-droplet" aria-hidden="true"></i></div><div><h3>Disponibilité des stocks de sang</h3><p>Solution IA en équipe, 2ᵉ place au Hackathon IA &amp; Santé (AEMBF, nov. 2025).</p></div></div>
+      <div class="card mini"><div class="ic navy"><i class="fa-solid fa-futbol" aria-hidden="true"></i></div><div><h3>Enquête nationale sur les infrastructures sportives (2025)</h3><p>Collecte numérique, formation des enquêteurs et analyse statistique.</p></div></div>
+      <div class="card mini"><div class="ic amber"><i class="fa-solid fa-coins" aria-hidden="true"></i></div><div><h3>Prix de l'or et croissance au Burkina Faso</h3><p>Modèle ARDL des effets de court et de long terme.</p></div></div>
+      <div class="card mini"><div class="ic teal"><i class="fa-solid fa-chart-column" aria-hidden="true"></i></div><div><h3>Déterminants de la croissance au Burkina Faso</h3><p>Régressions multiples sur données macroéconomiques.</p></div></div>
+      <div class="card mini"><div class="ic"><i class="fa-solid fa-globe" aria-hidden="true"></i></div><div><h3>StatsDecision — site full-stack Django</h3><p>Site présentant les services et projets d'un cabinet d'études.</p><a class="link" href="https://kaborealphonse.pythonanywhere.com" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Voir le site</a></div></div>
+      <div class="card mini"><div class="ic navy"><i class="fa-solid fa-store" aria-hidden="true"></i></div><div><h3>Mecaforce — gestion de quincaillerie</h3><p>Ventes, stocks et opérations commerciales.</p><a class="link" href="https://mecaforce.pythonanywhere.com" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Voir l'application</a></div></div>
+      <div class="card mini"><div class="ic amber"><i class="fa-solid fa-database" aria-hidden="true"></i></div><div><h3>Application Access de gestion des notes — ISSP</h3><p>Co-conception d'un outil de saisie et de suivi des notes des étudiants.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Parcours</div>
       <h2>Expérience professionnelle</h2>
+      <p>Les badges <span style="color:var(--teal);font-weight:600;">Preuve</span> renvoient vers l'attestation ou la page officielle correspondante.</p>
     </div>
-    <div class="reveal">
+    <div class="timeline reveal">
 
-      <div class="xp-row">
-        <div class="xp-date">Sept.–Oct. 2025</div>
-        <div class="xp-body">
-          <h3>Formateur — Python, Django &amp; Analyse de données</h3>
-          <div class="xp-org">Centre de formation, Ouagadougou</div>
-          <ul>
-            <li>Initiation à Python, Pandas et à l'analyse de données pour des apprenants non-spécialistes</li>
-            <li>Conception et animation de modules de formation de bout en bout</li>
-          </ul>
-        </div>
+      <div class="tl-item">
+        <div class="tl-dot"><i class="fa-solid fa-laptop" aria-hidden="true"></i></div>
+        <div class="tl-head"><h3>Consultant formateur — Excel avancé appliqué au suivi-évaluation</h3><span class="tl-date">16–20 nov. 2026</span></div>
+        <div class="tl-org">AfrEA-YEEs Burkina Faso (Jeunes évaluateurs émergents) · en ligne</div>
+        <ul><li>Formation de 238 participants (professionnels, étudiants, chercheurs d'emploi) de 14 pays africains et d'Italie, via Google Meet</li></ul>
+        <a class="proof" href="attestations/afrea-yees-excel-suivi-evaluation-2026.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Preuve : attestation de bonne exécution</a>
       </div>
 
-      <div class="xp-row">
-        <div class="xp-date">Depuis juin 2025</div>
-        <div class="xp-body">
-          <h3>Chargé de cours — Statistique descriptive appliquée au tourisme</h3>
-          <div class="xp-org">École Supérieure du Tourisme et Hôtellerie (ESTH)</div>
-          <ul>
-            <li>Cours magistraux de statistiques appliquées au tourisme</li>
-            <li>Travaux pratiques sur Microsoft Excel</li>
-            <li>Formation des étudiants à l'analyse et l'interprétation de données statistiques</li>
-            <li>Application des méthodes quantitatives aux problématiques du secteur touristique</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="xp-row">
-        <div class="xp-date">Juil.–Août 2025</div>
-        <div class="xp-body">
-          <h3>Assistant formateur — Machine Learning, Scraping &amp; Analyse de réseaux</h3>
-          <div class="xp-org">École d'été SICSS-ISSP-UQAM</div>
-          <ul>
-            <li>Encadrement de participants sur R, web scraping, analyse de texte et de réseaux</li>
-            <li>Formation aux modèles de machine learning et bonnes pratiques en data science</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="xp-row">
-        <div class="xp-date">2025</div>
-        <div class="xp-body">
-          <h3>Hackathon IA &amp; Santé — Plateforme de gestion des transfusions sanguines</h3>
-          <div class="xp-org">AEMBF, Ouagadougou</div>
-          <ul>
-            <li>Développement d'une solution IA pour optimiser la disponibilité des stocks de sang</li>
-            <li>Travail en équipe pluridisciplinaire sous contrainte de temps</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="xp-row">
-        <div class="xp-date">Août–Déc. 2024</div>
-        <div class="xp-body">
-          <h3>Assistant technique — Projet KIX-SEEDS</h3>
-          <div class="xp-org">ISSP, Université Joseph Ki-Zerbo</div>
-          <ul>
-            <li>Déploiement d'outils de collecte numérique et développement d'un tableau de bord R Shiny</li>
-            <li>Conception de questionnaires et d'architectures de systèmes de données</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="xp-row">
-        <div class="xp-date">Août–Sept. 2023</div>
-        <div class="xp-body">
-          <h3>Traitement des données RGA2</h3>
-          <div class="xp-org">DGESS — MARAH</div>
-          <ul>
-            <li>Apurement et traitement statistique des données du recensement général agricole</li>
-          </ul>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section id="projets">
-  <div class="wrap">
-    <div class="sec-title reveal">
-      <div class="eyebrow" style="color:var(--gold);">Réalisations</div>
-      <h2>Études de cas sélectionnées</h2>
-    </div>
-    <div class="case-grid reveal">
-
-      <div class="case">
-        <span class="tag">Socio-économie</span>
-        <h3>Résilience des ménages face aux chocs — EHCVM 2021</h3>
-        <p>Analyse statistique des données d'enquête EHCVM 2021 (Burkina Faso) pour étudier les stratégies d'adaptation des ménages face aux chocs économiques et sociaux.</p>
-      </div>
-
-      <div class="case">
-        <span class="tag">Machine Learning</span>
-        <h3>Détection de maladies des feuilles de tomate par IA</h3>
-        <p>Modèle de classification d'images fondé sur des réseaux de neurones convolutifs (CNN, ResNet, MobileNet) pour la détection automatique des maladies foliaires.</p>
-      </div>
-
-      <div class="case">
-        <span class="tag">Macroéconomie</span>
-        <h3>Prix de l'or &amp; croissance économique au Burkina Faso</h3>
-        <p>Analyse économétrique ARDL des effets de court et long terme des fluctuations du prix de l'or sur la croissance économique nationale.</p>
-      </div>
-
-      <div class="case">
-        <span class="tag">Macroéconomie</span>
-        <h3>Facteurs de la croissance économique au Burkina Faso</h3>
-        <p>Modélisation économétrique des déterminants de la croissance à travers des régressions multiples et l'analyse de données macroéconomiques.</p>
-      </div>
-
-      <div class="case">
-        <span class="tag">Développement web</span>
-        <h3>StatsDecision — application web full-stack Django</h3>
-        <p>Conception et déploiement d'un site institutionnel présentant les activités, services et projets du cabinet StatsDecision.</p>
-        <a href="https://kaborealphonse.pythonanywhere.com" target="_blank" rel="noopener">Voir le site ↗</a>
-      </div>
-
-      <div class="case">
-        <span class="tag">Développement web</span>
-        <h3>Mecaforce — gestion de quincaillerie</h3>
-        <p>Application web de gestion des ventes, des stocks et des opérations commerciales pour une quincaillerie.</p>
-        <a href="https://mecaforce.pythonanywhere.com" target="_blank" rel="noopener">Voir le site ↗</a>
-      </div>
-
-      <div class="case">
-        <span class="tag">Business Intelligence</span>
-        <h3>Dashboard R Shiny d'indicateurs statistiques</h3>
-        <p>Tableau de bord dynamique pour la visualisation et l'analyse d'indicateurs statistiques, conçu comme outil d'aide à la décision.</p>
-        <a href="https://dashbor.shinyapps.io/shinyapp/" target="_blank" rel="noopener">Voir le dashboard ↗</a>
-      </div>
-
-      <div class="case">
-        <span class="tag">Systèmes d'information</span>
-        <h3>Application Access de gestion des notes — ISSP</h3>
-        <p>Co-conception d'une application Microsoft Access pour la gestion et le suivi des notes des étudiants à l'ISSP.</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section id="competences" class="tint">
-  <div class="wrap">
-    <div class="sec-title reveal">
-      <div class="eyebrow">Boîte à outils</div>
-      <h2>Compétences clés</h2>
-    </div>
-    <div class="skill-cols reveal">
-      <div>
-        <h3 style="font-size:1rem;font-family:'Inter';font-weight:600;margin-bottom:14px;">Statistique &amp; économétrie</h3>
-        <ul class="skill-list">
-          <li>Statistiques descriptives et analyse multidimensionnelle — ACP, AFC, ACM, classification</li>
-          <li>Modèles linéaires et non linéaires — binaires, multinomiales, comptage, Tobit simple / généralisé</li>
-          <li>Modèles de durée — paramétriques et semi-paramétriques</li>
-          <li>Séries temporelles — Holt-Winters, AR, MA, ARIMA, SARIMA, ARDL, GARCH</li>
-          <li>Tests d'hypothèses paramétriques, semi- et non paramétriques</li>
-          <li>Machine learning — logit/probit, forêt aléatoire, XGBoost, réseaux de neurones, DBSCAN</li>
+      <div class="tl-item">
+        <div class="tl-dot"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></div>
+        <div class="tl-head"><h3>Chargé d'études — Satisfaction client &amp; analyse du portefeuille</h3><span class="tl-date">Août – oct. 2026</span></div>
+        <div class="tl-org">Coris Assurance Vie Burkina, Ouagadougou</div>
+        <ul>
+          <li>Conception et conduite d'une étude de satisfaction : questionnaire, collecte et analyse</li>
+          <li>Analyse du portefeuille clients : composition, segmentation et indicateurs de performance</li>
         </ul>
       </div>
-      <div>
-        <h3 style="font-size:1rem;font-family:'Inter';font-weight:600;margin-bottom:14px;">Outils &amp; technologies</h3>
-        <table class="tool-table">
-          <tr><td class="domain">Analyse de données</td><td>R, Python, STATA, SPSS</td></tr>
-          <tr><td class="domain">Développement web</td><td>Django, HTML, CSS, JavaScript</td></tr>
-          <tr><td class="domain">Bases de données</td><td>MySQL, PostgreSQL, MongoDB, Redis, Neo4j</td></tr>
-          <tr><td class="domain">BI &amp; visualisation</td><td>Power BI, R Shiny, Streamlit, Tableau</td></tr>
-          <tr><td class="domain">Collecte &amp; scraping</td><td>ODK, CSPro, R</td></tr>
-          <tr><td class="domain">Cloud &amp; DevOps</td><td>PythonAnywhere, GitHub Pages, AWS</td></tr>
-        </table>
+
+      <div class="tl-item">
+        <div class="tl-dot"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></div>
+        <div class="tl-head"><h3>Assistant formateur — École d'été SICSS-ISSP-UQAM 2026</h3><span class="tl-date">10–21 août 2026</span></div>
+        <div class="tl-org">ISSP, avec l'Université du Québec à Montréal</div>
+        <ul><li>Encadrement des participants en R, machine learning et analyse de données</li></ul>
+        <a class="proof" href="https://sicss.io/2026/issp/people" target="_blank" rel="noopener"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Preuve : page officielle SICSS 2026</a>
       </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"><i class="fa-brands fa-python" aria-hidden="true"></i></div>
+        <div class="tl-head"><h3>Formateur — Python, Django &amp; Excel avancé</h3><span class="tl-date">1–6 sept. 2025</span></div>
+        <div class="tl-org">ISSP, Ouagadougou</div>
+        <ul><li>Python pour l'analyse de données (2 jours), développement web avec Django (2 jours), Excel avancé (2 jours)</li></ul>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i></div>
+        <div class="tl-head"><h3>Assistant formateur — Évaluation économique en santé</h3><span class="tl-date">21–27 juil. 2025</span></div>
+        <div class="tl-org">École d'été ISSP-UQO (Université du Québec en Outaouais)</div>
+        <ul><li>Appui sous R aux analyses coût-bénéfice, coût-efficacité et coût-utilité (QALY, DALY)</li></ul>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></div>
+        <div class="tl-head"><h3>Assistant formateur — École d'été SICSS-ISSP 2025</h3><span class="tl-date">25 juin – 9 juil. 2025</span></div>
+        <div class="tl-org">ISSP, Ouagadougou</div>
+        <ul>
+          <li>Encadrement en R : web scraping, analyse textuelle et analyse de réseaux</li>
+          <li>Modèles logit, ridge, lasso et random forest ; bonnes pratiques en data science</li>
+        </ul>
+        <a class="proof" href="https://sicss.io/2025/issp/people" target="_blank" rel="noopener"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Preuve : page officielle SICSS 2025</a>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"><i class="fa-solid fa-person-chalkboard" aria-hidden="true"></i></div>
+        <div class="tl-head"><h3>Chargé de cours — Statistique descriptive appliquée au tourisme</h3><span class="tl-date">Depuis juin 2025</span></div>
+        <div class="tl-org">École Supérieure du Tourisme et Hôtellerie (ESTH)</div>
+        <ul><li>Cours magistraux et travaux pratiques sur Excel ; méthodes quantitatives appliquées au tourisme</li></ul>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"><i class="fa-solid fa-school" aria-hidden="true"></i></div>
+        <div class="tl-head"><h3>Assistant technique — Projet KIX-SEEDS</h3><span class="tl-date">Août – déc. 2024</span></div>
+        <div class="tl-org">ISSP, Université Joseph Ki-Zerbo</div>
+        <ul>
+          <li>Questionnaires (enseignants, élèves, écoles), outils de collecte numérique et architecture du système de données</li>
+          <li>Tableau de bord R Shiny de suivi des indicateurs de performance éducative</li>
+        </ul>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"><i class="fa-solid fa-wheat-awn" aria-hidden="true"></i></div>
+        <div class="tl-head"><h3>Traitement des données — Recensement général agricole (RGA2)</h3><span class="tl-date">Août – sept. 2023</span></div>
+        <div class="tl-org">DGESS, ministère de l'Agriculture (MARAH)</div>
+        <ul><li>Apurement et traitement statistique des données du recensement</li></ul>
+      </div>
+
     </div>
   </div>
 </section>
 
+<!-- ================= RESEARCH ================= -->
+<section id="recherche" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker"><i class="fa-solid fa-flask" aria-hidden="true"></i> Recherche</div>
+      <h2>Travaux de recherche</h2>
+      <p>Articles en cours, menés avec des chercheurs du Burkina Faso et du Canada.</p>
+    </div>
+    <div class="grid-2 reveal">
+      <div class="card pub"><div class="ic"><i class="fa-solid fa-person-dress" aria-hidden="true"></i></div><div>
+        <h3>Remariage et autonomie décisionnelle des femmes en Afrique subsaharienne : analyse des EDS de 34 pays</h3>
+        <div class="who">Avec le Pr Vissého Adjiwanou (Université de Montréal)</div>
+        <div class="meta">309 025 femmes en union (EDS 2008–2024) ; modèles logistiques pondérés et appariement.</div>
+        <span class="status">2026</span></div></div>
+      <div class="card pub"><div class="ic teal"><i class="fa-solid fa-book-open-reader" aria-hidden="true"></i></div><div>
+        <h3>Dynamiques de la recherche démographique dans les Cahiers québécois de démographie (1975–2025)</h3>
+        <div class="who">Avec le Pr Vissého Adjiwanou (Université de Montréal)</div>
+        <div class="meta">Modélisation thématique de 50 ans d'articles avec BERTopic et COFFEE.</div>
+        <span class="status">2026</span></div></div>
+      <div class="card pub"><div class="ic navy"><i class="fa-solid fa-children" aria-hidden="true"></i></div><div>
+        <h3>Disparités de genre dans les taux de promotion à l'école primaire au Burkina Faso</h3>
+        <div class="who">Avec le Dr Hervé Bassinga (ISSP)</div>
+        <span class="status review">En évaluation</span></div></div>
+      <div class="card pub"><div class="ic amber"><i class="fa-solid fa-person-running" aria-hidden="true"></i></div><div>
+        <h3>Activité physique et sportive et réduction des coûts de santé liés aux maladies non transmissibles au Burkina Faso</h3>
+        <div class="who">Avec le Dr Prosper Kaboré (Université de Kaya)</div>
+        <span class="status review">En évaluation</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ATTESTATIONS ================= -->
+<section id="attestations">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker"><i class="fa-solid fa-award" aria-hidden="true"></i> Preuves</div>
+      <h2>Attestations, distinctions et certifications</h2>
+      <p>Documents originaux consultables en ligne, avec liens de vérification lorsqu'ils existent.</p>
+    </div>
+
+    <div class="att-grid reveal">
+      <article class="card att">
+        <a class="thumb" href="attestations/datatour-cansd-2026-2e-place.jpg" target="_blank" rel="noopener"><img src="attestations/apercus/datatour.jpg" alt="Certificat d'excellence DataTour 2026, 2e place" loading="lazy" width="640" height="453"></a>
+        <div class="att-body">
+          <div class="att-type"><i class="fa-solid fa-trophy" aria-hidden="true"></i> Distinction · 2026</div>
+          <h3>CANSD 2026 — 2ᵉ place, phase internationale</h3>
+          <p>Coupe d'Afrique des Nations en science des données (DataTour, Data Afrique Hub). Équipe Burkindi Learning, Burkina Faso. Certificat n° DT26-WIN2-BF-00005.</p>
+          <div class="att-actions">
+            <a class="link" href="attestations/datatour-cansd-2026-2e-place.jpg" target="_blank" rel="noopener"><i class="fa-solid fa-image" aria-hidden="true"></i> Certificat</a>
+            <a class="link" href="https://datatour.dataafriquehub.org/leaderboard/" target="_blank" rel="noopener"><i class="fa-solid fa-ranking-star" aria-hidden="true"></i> Classement</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card att">
+        <a class="thumb" href="attestations/afrea-yees-excel-suivi-evaluation-2026.pdf" target="_blank" rel="noopener"><img src="attestations/apercus/afrea.jpg" alt="Attestation de bonne exécution AfrEA-YEEs Burkina Faso" loading="lazy" width="640" height="453"></a>
+        <div class="att-body">
+          <div class="att-type"><i class="fa-solid fa-file-signature" aria-hidden="true"></i> Attestation · 2026</div>
+          <h3>Formation « Excel avancé appliqué au suivi-évaluation »</h3>
+          <p>Attestation de bonne exécution, AfrEA-YEEs Burkina Faso. 238 participants, 15 pays, en ligne.</p>
+          <div class="att-actions">
+            <a class="link" href="attestations/afrea-yees-excel-suivi-evaluation-2026.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Attestation (PDF)</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card att">
+        <a class="thumb" href="attestations/google-coursera-data-foundations-2026.pdf" target="_blank" rel="noopener"><img src="attestations/apercus/google.jpg" alt="Certificat Google Foundations: Data, Data, Everywhere" loading="lazy" width="640" height="453"></a>
+        <div class="att-body">
+          <div class="att-type"><i class="fa-brands fa-google" aria-hidden="true"></i> Certification · 2026</div>
+          <h3>Google — Foundations: Data, Data, Everywhere</h3>
+          <p>Premier cours du certificat Google Data Analytics, délivré via Coursera le 20 février 2026.</p>
+          <div class="att-actions">
+            <a class="link" href="attestations/google-coursera-data-foundations-2026.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Certificat</a>
+            <a class="link" href="https://coursera.org/verify/B2UEZRZB6LQ1" target="_blank" rel="noopener"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Vérifier</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card att">
+        <a class="thumb" href="attestations/open-burkina-data-scraping-2024.jpg" target="_blank" rel="noopener"><img src="attestations/apercus/openburkina.jpg" alt="Certificat Open Burkina, Data Scraping Challenge, 2e place" loading="lazy" width="640" height="471"></a>
+        <div class="att-body">
+          <div class="att-type"><i class="fa-solid fa-medal" aria-hidden="true"></i> Distinction · 2024</div>
+          <h3>Data Scraping Challenge — 2ᵉ place</h3>
+          <p>Open Burkina : extraction des déclarations d'existence des associations du Burkina Faso (1–12 avril 2024).</p>
+          <div class="att-actions">
+            <a class="link" href="attestations/open-burkina-data-scraping-2024.jpg" target="_blank" rel="noopener"><i class="fa-solid fa-image" aria-hidden="true"></i> Certificat</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="sub-h reveal">Autres distinctions et certifications</h3>
+    <div class="cert-list reveal">
+      <div class="card cert"><div class="ic amber"><i class="fa-solid fa-medal" aria-hidden="true"></i></div><div><b>Hackathon IA &amp; Santé — 2ᵉ place</b><span>AEMBF · novembre 2025</span></div></div>
+      <div class="card cert"><div class="ic"><i class="fa-solid fa-language" aria-hidden="true"></i></div><div><b>Certificate of Excellence en anglais</b><span>EYE · avril 2026</span></div></div>
+      <div class="card cert"><div class="ic teal"><i class="fa-solid fa-diagram-successor" aria-hidden="true"></i></div><div><b>Conception d'un cadre de suivi-évaluation</b><span>UNICEF · juillet 2025</span></div></div>
+      <div class="card cert"><div class="ic navy"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></div><div><b>Certificat d'assistant formateur</b><span>SICSS-ISSP-UQAM · juin 2025</span></div></div>
+      <div class="card cert"><div class="ic"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i></div><div><b>Marketing digital</b><span>Université numérique Cheikh Anta Diop · mars 2024</span></div></div>
+    </div>
+
+    <h3 class="sub-h reveal">Où me retrouver en ligne</h3>
+    <div class="online reveal">
+      <a class="card" href="https://sicss.io/2026/issp/people" target="_blank" rel="noopener"><div class="ic"><i class="fa-solid fa-users-viewfinder" aria-hidden="true"></i></div><div><b>SICSS-ISSP-UQAM 2026</b><span>Liste officielle des assistants formateurs</span></div><i class="fa-solid fa-arrow-up-right-from-square ext" aria-hidden="true"></i></a>
+      <a class="card" href="https://sicss.io/2025/issp/people" target="_blank" rel="noopener"><div class="ic"><i class="fa-solid fa-users-viewfinder" aria-hidden="true"></i></div><div><b>SICSS-ISSP 2025</b><span>Liste officielle des assistants formateurs</span></div><i class="fa-solid fa-arrow-up-right-from-square ext" aria-hidden="true"></i></a>
+      <a class="card" href="https://coursera.org/verify/B2UEZRZB6LQ1" target="_blank" rel="noopener"><div class="ic teal"><i class="fa-solid fa-circle-check" aria-hidden="true"></i></div><div><b>Coursera</b><span>Vérification du certificat Google</span></div><i class="fa-solid fa-arrow-up-right-from-square ext" aria-hidden="true"></i></a>
+      <a class="card" href="https://datatour.dataafriquehub.org/leaderboard/" target="_blank" rel="noopener"><div class="ic amber"><i class="fa-solid fa-ranking-star" aria-hidden="true"></i></div><div><b>DataTour 2026</b><span>Classement officiel de la CANSD</span></div><i class="fa-solid fa-arrow-up-right-from-square ext" aria-hidden="true"></i></a>
+      <a class="card" href="https://www.linkedin.com/in/alphonse-kabore-9b6667299/" target="_blank" rel="noopener"><div class="ic navy"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></div><div><b>LinkedIn</b><span>Profil professionnel</span></div><i class="fa-solid fa-arrow-up-right-from-square ext" aria-hidden="true"></i></a>
+      <a class="card" href="https://github.com/kaborealpha" target="_blank" rel="noopener"><div class="ic navy"><i class="fa-brands fa-github" aria-hidden="true"></i></div><div><b>GitHub</b><span>Code et projets</span></div><i class="fa-solid fa-arrow-up-right-from-square ext" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="competences" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker"><i class="fa-solid fa-toolbox" aria-hidden="true"></i> Compétences</div>
+      <h2>Méthodes et outils</h2>
+    </div>
+    <div class="grid-3 reveal">
+      <div class="card skill-card"><h3><span class="ic"><i class="fa-solid fa-square-root-variable" aria-hidden="true"></i></span>Statistique &amp; économétrie</h3>
+        <div class="chips"><span class="chip">Méthodologie d'enquête</span><span class="chip">Analyse pondérée</span><span class="chip">ACP / AFC / ACM</span><span class="chip">CAH</span><span class="chip">Logit / Probit</span><span class="chip">Tobit</span><span class="chip">Modèles de durée</span><span class="chip">ARIMA / SARIMA</span><span class="chip">ARDL</span><span class="chip">GARCH</span></div></div>
+      <div class="card skill-card"><h3><span class="ic teal"><i class="fa-solid fa-microchip" aria-hidden="true"></i></span>Machine learning &amp; IA</h3>
+        <div class="chips"><span class="chip">Ridge / Lasso</span><span class="chip">Random Forest</span><span class="chip">XGBoost</span><span class="chip">LightGBM</span><span class="chip">DBSCAN</span><span class="chip">Isolation Forest</span><span class="chip">CNN</span><span class="chip">BERTopic</span><span class="chip">Analyse de réseaux</span><span class="chip">Web scraping</span></div></div>
+      <div class="card skill-card"><h3><span class="ic navy"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></span>Outils &amp; technologies</h3>
+        <div class="chips"><span class="chip">R</span><span class="chip">Python</span><span class="chip">Stata</span><span class="chip">SPSS</span><span class="chip">Excel avancé</span><span class="chip">Power BI</span><span class="chip">R Shiny</span><span class="chip">Streamlit</span><span class="chip">Tableau</span><span class="chip">ODK</span><span class="chip">CSPro</span><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span><span class="chip">Django</span><span class="chip">Git</span><span class="chip">AWS</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
 <section id="formation">
   <div class="wrap">
-    <div class="sec-title reveal">
-      <div class="eyebrow" style="color:var(--gold);">Crédentiels</div>
-      <h2>Formation &amp; certifications</h2>
+    <div class="sec-head reveal">
+      <div class="kicker"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Formation</div>
+      <h2>Formation et langues</h2>
     </div>
-    <div class="two-col reveal">
-      <div>
-        <div class="edu-item">
-          <h3>Ingénieur Statisticien Économiste (en cours)</h3>
-          <div class="when">ISSP — UJKZ · depuis oct. 2024</div>
-        </div>
-        <div class="edu-item">
-          <h3>Licence Pro — Analyse Statistique, Informatique Décisionnelle</h3>
-          <div class="when">ISSP — UJKZ · oct. 2021 – déc. 2024</div>
-          <p>Mémoire : « Défis de la numérisation du système statistique scolaire au Burkina Faso »</p>
-        </div>
-        <div class="edu-item">
-          <h3>MPSI — Math Physique Sciences de l'Ingénieur</h3>
-          <div class="when">École Polytechnique de Ouagadougou · 2020–2021</div>
-        </div>
-        <div class="edu-item">
-          <h3>Baccalauréat Série C</h3>
-          <div class="when">Lycée Provincial Dimdolobsom de Boussé · 2020</div>
-        </div>
-      </div>
-      <div>
-        <ul class="cert-list">
-          <li><span>Google Data Analytics — Fondations (Coursera)</span><span class="when">Fév. 2026</span></li>
-          <li><span>Conception d'un cadre de suivi-évaluation — UNICEF</span><span class="when">Juil. 2025</span></li>
-          <li><span>Certificat d'Assistant Formateur — SICSS-ISSP-UQAM</span><span class="when">Juin 2025</span></li>
-          <li><span>Data Scraping Challenge, Open Burkina — 2ᵉ place</span><span class="when">Avr. 2024</span></li>
-          <li><span>Certification Marketing Digital — UN Cheikh Anta Diop</span><span class="when">Mars 2024</span></li>
-        </ul>
-      </div>
+    <div class="grid-2 reveal">
+      <div class="card edu"><div class="ic"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i></div><div><h3>Ingénieur statisticien-économiste (dernière année)</h3><div class="when">ISSP — Université Joseph KI-ZERBO · 2024 – 2027 (prévu)</div></div></div>
+      <div class="card edu"><div class="ic teal"><i class="fa-solid fa-scroll" aria-hidden="true"></i></div><div><h3>Licence professionnelle en analyse statistique, option informatique décisionnelle</h3><div class="when">ISSP — Université Joseph KI-ZERBO · 2021 – 2024</div><p>Mémoire : « Défis de la numérisation du système statistique scolaire au Burkina Faso »</p></div></div>
+      <div class="card edu"><div class="ic navy"><i class="fa-solid fa-calculator" aria-hidden="true"></i></div><div><h3>MPSI — Mathématiques, physique et sciences de l'ingénieur</h3><div class="when">École Polytechnique de Ouagadougou · 2020 – 2021</div></div></div>
+      <div class="card edu"><div class="ic amber"><i class="fa-solid fa-book" aria-hidden="true"></i></div><div><h3>Baccalauréat série C</h3><div class="when">Lycée provincial Dimdolobsom de Boussé · 2020</div></div></div>
+    </div>
+    <div class="lang reveal">
+      <div><b>Français</b>courant, langue de travail</div>
+      <div><b>Mooré</b>langue maternelle</div>
+      <div><b>Anglais</b>professionnel (Certificate of Excellence, EYE)</div>
     </div>
   </div>
 </section>
 
-<section id="langues" class="tint">
-  <div class="wrap">
-    <div class="sec-title reveal">
-      <div class="eyebrow">Communication</div>
-      <h2>Langues</h2>
-    </div>
-    <div class="reveal lang-row">
-      <div class="lang-item"><div class="name">Français</div><div class="level">Très bien — courant</div></div>
-      <div class="lang-item"><div class="name">Anglais</div><div class="level">Assez bien — courant. Certificate of Excellence (EYE), avril 2026</div></div>
-      <div class="lang-item"><div class="name">Mooré</div><div class="level">Langue maternelle</div></div>
-    </div>
-  </div>
-</section>
+</main>
 
+<!-- ================= FOOTER ================= -->
 <footer id="contact">
   <div class="wrap foot-grid">
     <div>
-      <div class="eyebrow" style="color:var(--gold);">Disponibilité</div>
-      <h2>Discutons de votre prochaine mission de données.</h2>
-      <p class="sub">Disponible pour des missions d'analyse statistique, de modélisation économétrique, de formation ou de développement de tableaux de bord — en présentiel à Ouagadougou ou à distance.</p>
+      <div class="kicker" style="color:var(--sky);"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Contact</div>
+      <h2>Travaillons ensemble.</h2>
+      <p class="sub">Ouvert aux stages, missions d'analyse de données, études statistiques et formations, à Ouagadougou ou à distance.</p>
       <div class="cta-row">
-        <a class="btn primary" href="mailto:kaborealphonse75@gmail.com">Écrire un email</a>
-        <a class="btn ghost" href="tel:+22675987367">(+226) 75 98 73 67</a>
+        <a class="btn primary" href="mailto:kaborealphonse75@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Écrire un email</a>
+        <a class="btn outline" href="cv/CV_Alphonse_KABORE.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Télécharger le CV</a>
       </div>
     </div>
-    <div class="foot-links">
-      <div><div class="lbl">Email</div><a href="mailto:kaborealphonse75@gmail.com">kaborealphonse75@gmail.com</a></div>
-      <div><div class="lbl">Téléphone</div><a href="tel:+22675987367">(+226) 75 98 73 67</a></div>
-      <div><div class="lbl">Github</div><a href="https://kaborealpha.github.io" target="_blank" rel="noopener">kaborealpha.github.io</a></div>
-      <div><div class="lbl">Portfolio antérieur</div><a href="https://kaborealpha.github.io/Portefolio/" target="_blank" rel="noopener">Voir ↗</a></div>
+    <div class="contact-list">
+      <a href="mailto:kaborealphonse75@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span><small>Email</small>kaborealphonse75@gmail.com</span></a>
+      <a href="tel:+22675987367"><i class="fa-solid fa-phone" aria-hidden="true"></i><span><small>Téléphone</small>+226 75 98 73 67</span></a>
+      <a href="https://www.linkedin.com/in/alphonse-kabore-9b6667299/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i><span><small>LinkedIn</small>alphonse-kabore-9b6667299</span></a>
+      <a href="https://github.com/kaborealpha" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i><span><small>GitHub</small>github.com/kaborealpha</span></a>
+      <a href="https://kaborealpha.github.io" target="_blank" rel="noopener"><i class="fa-solid fa-globe" aria-hidden="true"></i><span><small>Site personnel</small>kaborealpha.github.io</span></a>
     </div>
   </div>
   <div class="wrap foot-bottom">
-    <span>KABORÉ Alphonse — Ouagadougou, Burkina Faso</span>
-    <span>Mis à jour le 29/06/2026</span>
+    <span>© 2026 Alphonse Kaboré · Ouagadougou, Burkina Faso</span>
+    <span>Mis à jour en décembre 2026</span>
   </div>
 </footer>
 
 <script>
+  document.documentElement.classList.add('js');
   const toggle = document.getElementById('navToggle');
   const links = document.getElementById('navLinks');
-  toggle.addEventListener('click', () => links.classList.toggle('open'));
-  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold:0.08 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  toggle.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+    toggle.innerHTML = open ? '<i class="fa-solid fa-xmark" aria-hidden="true"></i>' : '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+  });
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    links.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false');
+    toggle.innerHTML = '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+  }));
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.06 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  } else {
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+  }
 </script>
 
 </body>
